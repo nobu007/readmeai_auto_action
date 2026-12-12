@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "languages": [
+    "Python",
+    "YAML",
+    "Dockerfile"
+  ],
+  "generated": {
+    "by": "repo-env-scan/v1",
+    "at": "2026-12-12",
+    "evidence": [
+      "action.yml",
+      "Dockerfile",
+      "main.py",
+      "requirements.txt"
+    ]
+  }
+}
