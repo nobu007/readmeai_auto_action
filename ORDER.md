@@ -1,12 +1,15 @@
 # 短期作業順序 — readmeai_auto_action
 
-長期成果の正本は [docs/GOAL_LONG_TERM.md](docs/GOAL_LONG_TERM.md)。現在のゴールと唯一の次作業は [docs/GOAL.md](docs/GOAL.md) から [docs/MILESTONES.md](docs/MILESTONES.md) を参照する。
+長期成果は [docs/GOAL_LONG_TERM.md](docs/GOAL_LONG_TERM.md)。現在のWorkと受入条件は [docs/MILESTONES.md](docs/MILESTONES.md)、唯一の実行入口は [docs/GOAL.md](docs/GOAL.md)。
 
-## 現在の順序
+## 計画ノード
 
-1. `RAA-W-README-WORKFLOW-LINK`: READMEのworkflow案内をtracked `.github/workflows/test.yml` と一致させる。Task/Acceptanceと証拠は [Workカード](docs/MILESTONES.md#work-raa-w-readme-workflow-link) に記載。
-2. このWorkの受入後、Action契約に関する新しい実装証拠が見つかった場合だけ、次の具体的Workを計画する。候補や結論を先取りしない。
+- **Plan ID**: `RAA-PLAN-README-TRANSLATION`（既存IDを継続）
+- **到達点**: GitHub Action利用者がREADMEと公開入力・実行経路から実際の振る舞いを正しく理解できる。
+- **事業参照**: Task Packetに許可済みIDなし。repoの `PURPOSE.md` に基づく。
+- **現在の成果**: Project Indexのworkflow行をtracked `.github/workflows/test.yml` に結び、そのtriggerとtest jobを説明する。
+- **順序**: [RAA-W-README-WORKFLOW-LINK](docs/MILESTONES.md#work-raa-w-readme-workflow-link) のみ。受入後、新しい実装証拠がある場合に限り依存する次Workを立てる。
 
 ## 運用上の境界
 
-既存TAS driverとgateを使う。計画文書はdispatchを起動せず、enabled/pausedを変更しない。実装・文書変更は設定済みのTAS publish routeで通常の非draft PRへhandoffする。
+現在のTask Packet、[LOOP.md](LOOP.md)、既存TAS driver/gateに従う。計画文書は実装・Dot起動・dispatchを行わず、repo enabled/paused、global pause、host/budget gateを変更しない。変更は設定済みTAS publish routeで非draft PRへhandoffし、mergeはTASに任せる。今回の計画Workの作業枠は約30分（Asia/Tokyo）。
