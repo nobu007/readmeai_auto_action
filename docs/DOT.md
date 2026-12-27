@@ -13,7 +13,7 @@
 
 ## Commit guard
 
-`COMMIT_GUARD.json` のstandard ruleとrepository固有ruleを保つ。commit前に `python3 tools/commit_guard.py --root .` を実行し、`commit-msg` hookが有効であることを確認する。guard設定が壊れている場合は置換せず原因を報告する。
+`COMMIT_GUARD.json` のstandard ruleとrepository固有ruleを保つ。`commit-msg` hookが有効でない環境では、既存hookとの連携を保つinstallerを `python3 tools/commit_guard.py --install` で実行する。commit前に `python3 tools/commit_guard.py --root .` を実行する。guard設定が壊れている場合は置換せず原因を報告する。
 
 ## 境界とhandoff
 
