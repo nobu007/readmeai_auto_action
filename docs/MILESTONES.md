@@ -24,7 +24,7 @@
 
 ## 作業
 
-### RAA-W-README-WORKFLOW-LINK
+### Work RAA-W-README-WORKFLOW-LINK
 Status: ready
 Task: README.md Project Indexのworkflow行をtracked .github/workflows/test.ymlへの有効なrepo内相対リンクにし、push to mainとpull_requestでtest jobを実行する用途を説明する。
 Acceptance: 変更後のworkflow行のリンクがtracked .github/workflows/test.ymlに解決し、deployment/releaseの主張がなく、triggerとtest jobの説明がworkflow YAMLに一致する。
